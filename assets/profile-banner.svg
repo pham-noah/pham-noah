@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Pham Noah — games, tools, and personal projects</title>
+  <desc id="desc">A restrained editorial-style developer banner for Pham Noah, featuring games, tools, Android projects, Rust, and local software.</desc>
+
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="320" rx="16"/></clipPath>
+    <pattern id="fineGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#d8d1c3" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- A quiet, ink-and-paper palette instead of a generic neon gradient. -->
+    <rect width="1280" height="320" fill="#171717"/>
+    <rect width="1280" height="320" fill="url(#fineGrid)"/>
+    <rect x="0" y="0" width="22" height="320" fill="#d76532"/>
+
+    <!-- Small editorial marker -->
+    <text x="58" y="48" fill="#d76532" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">PHAM / 01</text>
+    <line x1="58" y1="60" x2="708" y2="60" stroke="#e9e1d2" stroke-opacity="0.22"/>
+
+    <!-- Main identity -->
+    <text x="56" y="142" fill="#f0eadf" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="60" font-weight="800" letter-spacing="-3">PHAM NOAH</text>
+    <text x="59" y="177" fill="#d76532" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="600">I make games and useful tools.</text>
+    <text x="59" y="207" fill="#aaa398" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">Rust, Android, Godot, and whatever I am learning next.</text>
+
+    <!-- One human-scale note, not a slogan stack -->
+    <text x="59" y="268" fill="#e9e1d2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">mostly local · sometimes unfinished · always mine</text>
+
+    <!-- Project index: specific, useful, and visually quieter than a card grid -->
+    <g transform="translate(790 52)">
+      <text x="0" y="0" fill="#aaa398" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">CURRENT WORK</text>
+      <line x1="0" y1="17" x2="424" y2="17" stroke="#e9e1d2" stroke-opacity="0.22"/>
+
+      <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+        <text x="0" y="58" fill="#d76532" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">01</text>
+        <text x="45" y="58" fill="#f0eadf" font-size="20" font-weight="700">RustyFiles</text>
+        <text x="45" y="79" fill="#aaa398" font-size="13">file manager · Rust</text>
+        <line x1="0" y1="96" x2="424" y2="96" stroke="#e9e1d2" stroke-opacity="0.13"/>
+
+        <text x="0" y="133" fill="#d76532" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">02</text>
+        <text x="45" y="133" fill="#f0eadf" font-size="20" font-weight="700">LiteTube</text>
+        <text x="45" y="154" fill="#aaa398" font-size="13">native YouTube client</text>
+        <line x1="0" y1="171" x2="424" y2="171" stroke="#e9e1d2" stroke-opacity="0.13"/>
+
+        <text x="0" y="208" fill="#d76532" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">03</text>
+        <text x="45" y="208" fill="#f0eadf" font-size="20" font-weight="700">Kairn / Atonacht</text>
+        <text x="45" y="229" fill="#aaa398" font-size="13">offline reading · Markdown notes</text>
+      </g>
+    </g>
+
+    <!-- A single recognizable mark: a deliberately imperfect project arrow. -->
+    <g transform="translate(696 228)" fill="none" stroke="#d76532" stroke-width="3">
+      <path d="M0 0h48l14-14M48 0L62 14"/>
+      <path d="M13 24h58" stroke="#e9e1d2" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+
+    <!-- Bottom rule and small signature -->
+    <line x1="58" y1="294" x2="1224" y2="294" stroke="#e9e1d2" stroke-opacity="0.20"/>
+    <text x="58" y="313" fill="#756f66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4">GAMES / TOOLS / SIDE PROJECTS</text>
+    <text x="1224" y="313" text-anchor="end" fill="#756f66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">pham-noah.github.io</text>
+  </g>
+
+  <rect x="1" y="1" width="1278" height="318" rx="16" fill="none" stroke="#e9e1d2" stroke-opacity="0.18" stroke-width="2"/>
+</svg>

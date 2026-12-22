@@ -1,3 +1,5 @@
+![Pham Noah Banner](./assets/profile-banner.svg)
+
 # Hi, I'm Pham Noah
 
 I'm Pham Van Ngoc, but most people know me as **Pham Noah**.
