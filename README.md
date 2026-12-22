@@ -1,44 +1,41 @@
 # Hi, I'm Pham Noah
 
-I'm Pham Ngoc Van, also known as **Pham Noah** — a developer who enjoys building games, desktop tools, Android applications, and privacy-focused software.
+I'm Pham Van Ngoc, but most people know me as **Pham Noah**.
 
-I like learning by building complete projects, from the first prototype to a usable application.
+I like making games, desktop tools, and Android apps. I usually learn by starting a project and figuring things out as I go. I also prefer software that works locally and does not need an account for everything.
 
-## What I work with
+## Things I use
 
 - Rust
 - C++
 - Python
 - Godot
-- Android development
-- Desktop applications
-- Local-first and privacy-focused software
+- Android / Kotlin
+- Desktop development
 
-## Featured projects
+## Projects
 
 ### [RustyFiles](https://github.com/pham-noah/rustyfiles)
 
-A fast file manager for Windows and macOS, written in Rust, with tabs, dual panes, archive browsing, and file previews.
+A file manager for Windows and macOS that I'm writing in Rust. It has tabs, dual panes, archive browsing, and file previews.
 
 ### [LiteTube](https://github.com/pham-noah/LiteTube)
 
-A native YouTube client for Windows, Linux, and Android with privacy-focused features.
+A native YouTube client for Windows, Linux, and Android. It is built around the features I want from a YouTube app, without ads or tracking.
 
 ### [Kairn](https://github.com/pham-noah/kairn-reader)
 
-An offline EPUB reader for Android that keeps your library, notes, and reading private.
+An offline EPUB reader for Android. Your books, notes, and reading library stay on your device.
 
 ### [Atonacht Revival](https://github.com/pham-noah/atonacht-revival)
 
-A local-first notes and task application built around plain Markdown files, with no accounts or cloud service required.
+A revival of Atonacht built around plain Markdown files, with notes and tasks and no account or cloud service required.
 
-## Current goals
+## What I'm working on
 
-- Improve my Rust and C++ skills
-- Build polished games with Godot
-- Create useful software that is fast, private, and easy to use
-- Continue learning through ambitious projects
+- Getting better at Rust and C++
+- Making games with Godot
+- Finishing more projects instead of starting even more of them
+- Building software that is useful, fast, and easy to understand
 
-## Contact
-
-You can explore my projects here on GitHub. More links and project demos will be added as they become available.
+Most of my projects are works in progress, so things may change as I learn.
