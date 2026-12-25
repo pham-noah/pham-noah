@@ -4,6 +4,8 @@
 
 I'm Pham Van Ngoc, but most people know me as **Pham Noah**.
 
+<a href="https://discord.gg/tz42eZyNtD"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Join the Discord"></a>
+
 I like making games, desktop tools, and Android apps. I usually learn by starting a project and figuring things out as I go. I also prefer software that works locally and does not need an account for everything.
 
 ## Things I use
