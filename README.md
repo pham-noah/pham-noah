@@ -25,9 +25,13 @@ I like making games, desktop tools, and Android apps. I usually learn by startin
 
 A file manager for Windows and macOS that I'm writing in Rust. It has tabs, dual panes, archive browsing, and file previews.
 
-### [LiteTube](https://github.com/pham-noah/LiteTube)
+### [RustyWallpaper](https://github.com/pham-noah/rustywallpaper)
 
-A native YouTube client for Windows, Linux, and Android. It is built around the features I want from a YouTube app, without ads or tracking.
+A live wallpaper app for Windows, written in Rust. Video, images, GIFs, web pages and Wallpaper Engine scenes play behind your desktop icons, with a studio for every display.
+
+### [RustySweep](https://github.com/pham-noah/rustysweep)
+
+A disk cleaner for Windows that frees browser and app caches, temp files and package caches. It also shows what is using your RAM and what starts with Windows.
 
 ### [Kairn](https://github.com/pham-noah/kairn-reader)
 
