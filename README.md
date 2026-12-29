@@ -44,11 +44,11 @@ A revival of Atonacht built around plain Markdown files, with notes and tasks an
 ## Star history
 
 <p align="center">
-  <a href="https://www.star-history.com/?repos=pham-noah%2Frustysweep%2Cpham-noah%2Frustywallpaper%2Cpham-noah%2Fatonacht-revival&type=date&legend=top-left">
+  <a href="https://www.star-history.com/?repos=pham-noah%2Frustysweep%2Cpham-noah%2Frustywallpaper%2Cpham-noah%2Fatonacht-revival%2Cpham-noah%2Fkairn-reader&type=date&legend=top-left">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pham-noah/rustysweep,pham-noah/rustywallpaper,pham-noah/atonacht-revival&type=date&theme=dark&legend=top-left" />
-      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=pham-noah/rustysweep,pham-noah/rustywallpaper,pham-noah/atonacht-revival&type=date&legend=top-left" />
-      <img alt="Star history of RustySweep, RustyWallpaper and Atonacht Revival" src="https://api.star-history.com/chart?repos=pham-noah/rustysweep,pham-noah/rustywallpaper,pham-noah/atonacht-revival&type=date&legend=top-left" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pham-noah/rustysweep,pham-noah/rustywallpaper,pham-noah/atonacht-revival,pham-noah/kairn-reader&type=date&theme=dark&legend=top-left" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=pham-noah/rustysweep,pham-noah/rustywallpaper,pham-noah/atonacht-revival,pham-noah/kairn-reader&type=date&legend=top-left" />
+      <img alt="Star history of RustySweep, RustyWallpaper, Atonacht Revival and Kairn" src="https://api.star-history.com/chart?repos=pham-noah/rustysweep,pham-noah/rustywallpaper,pham-noah/atonacht-revival,pham-noah/kairn-reader&type=date&legend=top-left" />
     </picture>
   </a>
 </p>
