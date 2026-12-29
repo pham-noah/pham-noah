@@ -41,6 +41,18 @@ An offline EPUB reader for Android. Your books, notes, and reading library stay 
 
 A revival of Atonacht built around plain Markdown files, with notes and tasks and no account or cloud service required.
 
+## Star history
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=pham-noah%2Frustysweep%2Cpham-noah%2Frustywallpaper%2Cpham-noah%2Fatonacht-revival&type=date&legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pham-noah/rustysweep,pham-noah/rustywallpaper,pham-noah/atonacht-revival&type=date&theme=dark&legend=top-left" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=pham-noah/rustysweep,pham-noah/rustywallpaper,pham-noah/atonacht-revival&type=date&legend=top-left" />
+      <img alt="Star history of RustySweep, RustyWallpaper and Atonacht Revival" src="https://api.star-history.com/chart?repos=pham-noah/rustysweep,pham-noah/rustywallpaper,pham-noah/atonacht-revival&type=date&legend=top-left" />
+    </picture>
+  </a>
+</p>
+
 ## What I'm working on
 
 - Getting better at Rust and C++
